@@ -1,0 +1,6 @@
+{
+  "name": "Script Engine",
+  "description": "Expand podcast briefs into contemplative, broadcast-ready narrative scripts in the style of Sir David Attenborough.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
